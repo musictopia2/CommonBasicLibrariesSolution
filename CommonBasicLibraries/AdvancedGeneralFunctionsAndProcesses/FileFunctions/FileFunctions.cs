@@ -1,6 +1,28 @@
-﻿namespace CommonBasicLibraries.AdvancedGeneralFunctionsAndProcesses.FileFunctions;
+﻿using System.Security.Cryptography;
+namespace CommonBasicLibraries.AdvancedGeneralFunctionsAndProcesses.FileFunctions;
 public static class FileFunctions
 {
+    public static string GetHash(string path)
+    {
+        using var stream = File.OpenRead(bb1.GetCleanedPath(path));
+        return Convert.ToHexString(SHA256.HashData(stream));
+    }
+    public static string? GetDestinationHash(string path)
+    {
+        try
+        {
+            return GetHash(path);
+        }
+        catch (FileNotFoundException)
+        {
+            return null;
+        }
+        catch (DirectoryNotFoundException)
+        {
+            return null;
+        }
+    }
+
     public static string GetApplicationDataFilePath(string appName, string fileName)
     {
         if (string.IsNullOrWhiteSpace(appName))
