@@ -1,0 +1,3 @@
+﻿namespace CommonBasicLibraries.AdvancedGeneralFunctionsAndProcesses.OptionalValues;
+
+public readonly record struct None;
