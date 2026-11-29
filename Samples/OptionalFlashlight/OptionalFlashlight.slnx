@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../CommonBasicLibraries/CommonBasicLibraries.csproj" />
+  <Project Path="OptionalFlashlight.csproj" />
+</Solution>
