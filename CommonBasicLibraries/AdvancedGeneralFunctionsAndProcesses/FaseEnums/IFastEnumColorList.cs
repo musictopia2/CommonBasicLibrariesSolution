@@ -1,4 +1,4 @@
-﻿namespace CommonBasicLibraries.BasicDataSettingsAndProcesses;
+﻿namespace CommonBasicLibraries.AdvancedGeneralFunctionsAndProcesses.FaseEnums;
 public interface IFastEnumColorList<A> : IFastEnumColorSimple, IFastEnumList<A>
     where A : struct, IFastEnumColorList<A>
 {

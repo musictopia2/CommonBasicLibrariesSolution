@@ -1,4 +1,4 @@
-﻿namespace CommonBasicLibraries.BasicDataSettingsAndProcesses;
+﻿namespace CommonBasicLibraries.AdvancedGeneralFunctionsAndProcesses.FaseEnums;
 public interface IFastEnumColorSimple : IFastEnumSimple
 {
     string Color { get; }

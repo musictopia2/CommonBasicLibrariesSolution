@@ -1,4 +1,4 @@
-﻿namespace CommonBasicLibraries.BasicDataSettingsAndProcesses;
+﻿namespace CommonBasicLibraries.AdvancedGeneralFunctionsAndProcesses.FaseEnums;
 public interface IFastEnumSimple
 {
     int Value { get; }
